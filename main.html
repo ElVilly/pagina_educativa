@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUV-FIEC - Ingeniería Informática</title>
+    <link rel="icon" href="./assets/logoup.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/modal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+
+</head>
+
+<body>
+    <!-- Contenido principal de la página -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img src="assets/LOGO_FIEC.png" alt="FIEC" class="nav-logo">
+                <span>CRUV-FIEC</span>
+            </div>
+            <!-- Área de bienvenida del usuario -->
+            <div class="user-welcome" id="userWelcome">
+                <span id="userName">Usuario</span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="inicio" class="hero-section">
+            <img src="assets/ing_inf.png" alt="Banner de Bienvenida de Ingeniería Informática"
+                class="hero-banner-image">
+        </section>
+    </main>
+
+    <!-- Sección de 3 columnas -->
+    <section class="info-sections" id="carreras">
+        <div class="section-container">
+            <!-- Sección 1: Perfil del Egresado -->
+            <div class="info-card">
+                <div class="card-icon">🎓</div>
+                <h3>Perfil del Egresado</h3>
+                <div class="card-content">
+                    <p>El licenciado en Ingeniería en Informática egresado de esta carrera debe ser un profesional
+                        de la ingeniería poseedor de conocimientos multidisciplinarios, científicos y tecnológicos
+                        necesarios para aplicar la informática en diversos ambientes tales como: Teleinformática,
+                        Industria, Comercio, Educación, Doméstico, Social.</p>
+                </div>
+            </div>
+
+            <!-- Sección 2: Requisitos de Ingreso -->
+            <div class="info-card">
+                <div class="card-icon">📝</div>
+                <h3>Requisitos de Ingreso</h3>
+                <div class="card-content">
+                    <p>Podrán ingresar a la Carrera de Licenciatura en Ingeniería en Informática los Bachilleres en
+                        Ciencias, Ciencias con instrumentación en Informática, Industrial (Electrónica,
+                        Electricidad, Electromecánica) y Agropecuario.</p>
+                    <p><strong>Deben:</strong></p>
+                    <ul>
+                        <li>Presentar las pruebas Psicológica y de Capacidades Académicas, de acuerdo con el
+                            calendario de la Coordinación de Admisión.</li>
+                        <li>Participar de un curso propedéutico, en el mes febrero.</li>
+                    </ul>
+                    <p class="note">Las inscripciones se realizan en la coordinación de la Facultad de Informática,
+                        Electrónica y Comunicación, desde el mes de diciembre.</p>
+                </div>
+            </div>
+
+            <!-- Sección 3: Plan de Estudios -->
+            <div class="info-card">
+                <div class="card-icon">📚</div>
+                <h3>Plan de Estudios</h3>
+                <div class="card-content">
+                    <p>Descarga el plan de estudios actualizado de la carrera de Licenciatura en Ingeniería en
+                        Informática para conocer todas las materias, créditos y estructura académica.</p>
+                    <a href="https://cruv-fiec.com/images/oferta/LII/Plan-de-estudios-0002-LII.pdf" target="_blank"
+                        class="download-btn">
+                        📥 Descargar Plan de Estudios
+                    </a>
+                    <p class="file-info">PDF • Actualizado • 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Futurista -->
+    <section class="future-section" id="porque-ingenieria">
+        <div class="future-background">
+            <div class="particles-container" id="particles-js"></div>
+        </div>
+        <div class="future-content">
+            <h2 class="future-title">
+                <span class="gradient-text">¿Por Qué Ingeniería Informática?</span>
+            </h2>
+            <p class="future-subtitle">No solo es programar. Es crear el futuro.</p>
+
+            <div class="future-grid">
+                <div class="future-card">
+                    <div class="future-icon">🚀</div>
+                    <h3>Innovación Constante</h3>
+                    <p>Tecnologías que se renuevan cada 6 meses. Nunca te quedarás obsoleto.</p>
+                </div>
+
+                <div class="future-card">
+                    <div class="future-icon">💼</div>
+                    <h3>Alta Demanda Laboral</h3>
+                    <p>+30% crecimiento anual en puestos tech. Salarios competitivos globalmente.</p>
+                </div>
+
+                <div class="future-card">
+                    <div class="future-icon">🌍</div>
+                    <h3>Impacto Global</h3>
+                    <p>Trabaja desde cualquier lugar del mundo. Empresas internacionales te buscan.</p>
+                </div>
+
+                <div class="future-card">
+                    <div class="future-icon">🧠</div>
+                    <h3>Resolución de Problemas</h3>
+                    <p>Desarrolla pensamiento crítico y lógico aplicado a desafíos reales.</p>
+                </div>
+            </div>
+
+            <div class="future-cta">
+                <button class="cta-futurist" onclick="scrollToSection('tech-showcase')">
+                    Ver Tecnologías
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase de Tecnologías -->
+    <section class="tech-showcase" id="tech-showcase">
+        <h2>Tecnologías que Dominarás</h2>
+        <div class="tech-grid">
+            <div class="tech-card" data-tech="ai">
+                <div class="tech-icon">🤖</div>
+                <h3>Inteligencia Artificial</h3>
+                <p>Machine Learning & Deep Learning</p>
+                <div class="tech-progress">
+                    <div class="progress-bar" data-width="95"></div>
+                </div>
+            </div>
+
+            <div class="tech-card" data-tech="blockchain">
+                <div class="tech-icon">⛓️</div>
+                <h3>Blockchain</h3>
+                <p>Contratos inteligentes & Web3</p>
+                <div class="tech-progress">
+                    <div class="progress-bar" data-width="88"></div>
+                </div>
+            </div>
+
+            <div class="tech-card" data-tech="cloud">
+                <div class="tech-icon">☁️</div>
+                <h3>Cloud Computing</h3>
+                <p>AWS, Azure & Google Cloud</p>
+                <div class="tech-progress">
+                    <div class="progress-bar" data-width="92"></div>
+                </div>
+            </div>
+
+            <div class="tech-card" data-tech="cybersecurity">
+                <div class="tech-icon">🛡️</div>
+                <h3>Ciberseguridad</h3>
+                <p>Ethical Hacking & Security</p>
+                <div class="tech-progress">
+                    <div class="progress-bar" data-width="90"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas Animadas -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number" data-target="95">0</div>
+                <div class="stat-label">% Empleabilidad</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="150">0</div>
+                <div class="stat-label">Empresas Colaboradoras</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="45">0</div>
+                <div class="stat-label">% Salario Superior</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="98">0</div>
+                <div class="stat-label">% Satisfacción</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Interactiva -->
+    <section class="code-demo">
+        <h2>Tu Futuro en Código</h2>
+        <div class="code-editor">
+            <div class="editor-header">
+                <div class="window-controls">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span class="file-name">futuro.js</span>
+            </div>
+            <div class="editor-content">
+                <pre><code class="javascript">class TuFuturo {
+    constructor() {
+        this.carrera = "Ingeniería Informática";
+        this.habilidades = ["IA", "Blockchain", "Cloud", "VR"];
+        this.salario = "Competitivo";
+        this.impacto = "Global";
+    }
+    
+    comenzar() {
+        const innovacion = this.crearSoluciones();
+        const empleo = this.conseguirTrabajo();
+        return this.transformarMundo(innovacion, empleo);
+    }
+    
+    crearSoluciones() {
+        return "Startup revolucionaria";
+    }
+    
+    conseguirTrabajo() {
+        return "Ofertas internacionales";
+    }
+    
+    transformarMundo(innovacion, empleo) {
+        return "Éxito garantizado 🚀";
+    }
+}
+
+// ¿Listo para comenzar?
+const tuCamino = new TuFuturo();
+console.log(tuCamino.comenzar());
+// Output: "Éxito garantizado 🚀"</code></pre>
+            </div>
+        </div>
+    </section>
+    </main>
+    <!-- Testimonios -->
+    <section class="testimonials-section">
+        <h2>Lo Dicen Nuestros Egresados</h2>
+        <div class="testimonials-carousel">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>"La carrera me dio las herramientas para trabajar en Silicon Valley. Hoy soy Senior Developer en
+                        Google."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="assets/maria.jpg" alt="María González">
+                    <div class="author-info">
+                        <h4>María González</h4>
+                        <p>Software Engineer @ Google</p>
+                        <span>Promoción 2020</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>"Creé mi startup con compañeros de la facultad. Hoy tenemos 20 empleados y facturamos $1M anual."
+                    </p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="assets/carlos.jpg" alt="Carlos Rodríguez">
+                    <div class="author-info">
+                        <h4>Carlos Rodríguez</h4>
+                        <p>CEO @ TechSolutions</p>
+                        <span>Promoción 2018</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Sección de Calendario Académico -->
+    <section class="calendar-section" id="calendario">
+        <h2>Calendario Académico 2026</h2>
+        <div class="calendar-container">
+
+            <!-- Periodo de Verano -->
+            <div class="period-card">
+                <div class="period-header">
+                    <h3>Periodo de Verano 2026</h3>
+                    <span class="period-dates">Enero - Marzo 2026</span>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Ene 5-10</div>
+                        <div class="timeline-content">
+                            <h4>Matrícula</h4>
+                            <p>Periodo de matrícula para cursos de verano</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Ene 12</div>
+                        <div class="timeline-content">
+                            <h4>Inicio de Clases</h4>
+                            <p>Comienzo del periodo de verano</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Feb 21</div>
+                        <div class="timeline-content">
+                            <h4>Fin de Clases</h4>
+                            <p>Finalización del periodo lectivo</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Feb 23-28</div>
+                        <div class="timeline-content">
+                            <h4>Exámenes Finales</h4>
+                            <p>Periodo de evaluaciones finales</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Mar 7</div>
+                        <div class="timeline-content">
+                            <h4>Cierre Oficial</h4>
+                            <p>Finalización oficial del verano</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Primer Semestre -->
+            <div class="period-card">
+                <div class="period-header">
+                    <h3>Primer Semestre 2026</h3>
+                    <span class="period-dates">Marzo - Julio 2026</span>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Mar 2-7</div>
+                        <div class="timeline-content">
+                            <h4>Matrícula Primer Ingreso</h4>
+                            <p>Matrícula para estudiantes de nuevo ingreso</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Mar 9-21</div>
+                        <div class="timeline-content">
+                            <h4>Matrícula Regulares</h4>
+                            <p>Matrícula para estudiantes regulares</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Mar 23</div>
+                        <div class="timeline-content">
+                            <h4>Inicio de Clases</h4>
+                            <p>Comienzo del primer semestre</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Abr 11</div>
+                        <div class="timeline-content">
+                            <h4>Retiro e Inclusión</h4>
+                            <p>Último día para retiro e inclusión de materias</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Jul 4</div>
+                        <div class="timeline-content">
+                            <h4>Fin de Clases</h4>
+                            <p>Finalización del periodo lectivo</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Jul 6-18</div>
+                        <div class="timeline-content">
+                            <h4>Exámenes Finales</h4>
+                            <p>Periodo de evaluaciones finales</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Segundo Semestre -->
+            <div class="period-card">
+                <div class="period-header">
+                    <h3>Segundo Semestre 2026</h3>
+                    <span class="period-dates">Agosto - Diciembre 2026</span>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Ago 3-15</div>
+                        <div class="timeline-content">
+                            <h4>Matrícula</h4>
+                            <p>Periodo de matrícula regular</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Ago 4 - Sep 5</div>
+                        <div class="timeline-content">
+                            <h4>Pago de Matrícula</h4>
+                            <p>Periodo para realizar pagos de matrícula</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Ago 17</div>
+                        <div class="timeline-content">
+                            <h4>Inicio de Clases</h4>
+                            <p>Comienzo del segundo semestre</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Sep 5</div>
+                        <div class="timeline-content">
+                            <h4>Retiro e Inclusión</h4>
+                            <p>Último día para retiro e inclusión de materias</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Nov 28</div>
+                        <div class="timeline-content">
+                            <h4>Fin de Clases</h4>
+                            <p>Finalización del periodo lectivo</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Nov 30 - Dic 12</div>
+                        <div class="timeline-content">
+                            <h4>Exámenes Finales</h4>
+                            <p>Periodo de evaluaciones finales</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Alianzas con empresas  -->
+    <section class="partners-section">
+        <h2>Aliados Estratégicos</h2>
+        <div class="partners-grid">
+            <div class="partner-logo" data-company="google">
+                <img src="assets/google.png" alt="Google">
+            </div>
+            <div class="partner-logo" data-company="microsoft">
+                <img src="assets/microsoft.jpg" alt="Microsoft">
+            </div>
+            <div class="partner-logo" data-company="amazon">
+                <img src="assets/aws.png" alt="Amazon Web Services">
+            </div>
+            <div class="partner-logo" data-company="ibm">
+                <img src="assets/ibm.jpg" alt="IBM">
+            </div>
+        </div>
+    </section>
+    <!-- Simulador de Carrera -->
+    <section class="career-simulator">
+        <h2>Simula Tu Futuro Salarial</h2>
+        <div class="simulator-container">
+            <div class="simulator-controls">
+                <div class="simulator-field">
+                    <label>Especialización:</label>
+                    <select id="specialization">
+                        <option value="ai">Inteligencia Artificial</option>
+                        <option value="web">Desarrollo Web Fullstack</option>
+                        <option value="data">Ciencia de Datos</option>
+                        <option value="cyber">Ciberseguridad</option>
+                        <option value="cloud">Cloud Architecture</option>
+                    </select>
+                </div>
+                <div class="simulator-field">
+                    <label>Experiencia (años):</label>
+                    <input type="range" id="experience" min="0" max="10" value="2">
+                    <span id="exp-value">2 años</span>
+                </div>
+            </div>
+            <div class="simulator-result">
+                <div class="salary-display">
+                    <span id="salary-amount">$45,000</span>
+                    <small>salario anual estimado</small>
+                </div>
+                <div class="salary-comparison">
+                    <p>+125% sobre el promedio nacional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Galeria de Proyectos -->
+    <section class="projects-gallery">
+        <h2>Proyectos Destacados</h2>
+        <div class="projects-grid">
+            <div class="project-card" data-category="ai">
+                <div class="project-image">
+                    <img src="assets/sistema reconocimiento.png" alt="Sistema de Reconocimiento Facial">
+                    <div class="project-overlay">
+                        <h4>Reconocimiento Facial con IA</h4>
+                        <p>Sistema de seguridad biométrica</p>
+                        <button class="view-project">Ver Demo</button>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-category="blockchain">
+                <div class="project-image">
+                    <img src="assets/blockchain.png" alt="Plataforma Blockchain">
+                    <div class="project-overlay">
+                        <h4>Voting System on Blockchain</h4>
+                        <p>Sistema de votación descentralizado</p>
+                        <button class="view-project">Ver Código</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Interactivo -->
+    <section class="faq-section">
+        <h2>Preguntas Frecuentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">
+                    ¿Cuál es la duración de la carrera?
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>La carrera tiene una duración de 5 años (10 semestres) con posibilidad de intercambios
+                        internacionales.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    ¿Hay oportunidades de becas?
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Sí, ofrecemos becas por excelencia académica, deportiva y apoyo económico. Más del 40% de
+                        nuestros estudiantes reciben algún tipo de beca.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Modal de bienvenida -->
+    <div class="modal" id="welcomeModal">
+        <div class="modal-content">
+            <h2>¡Bienvenido/a!</h2>
+            <p>Por favor ingresa tus datos para personalizar tu experiencia</p>
+
+            <form id="userForm">
+                <div class="form-group">
+                    <label for="firstName">Nombre:</label>
+                    <input type="text" id="firstName" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Apellido:</label>
+                    <input type="text" id="lastName" placeholder="Tu apellido" required>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="btn btn-primary">Ingresar</button>
+                    <button type="button" class="btn btn-secondary" id="guestBtn">Invitado</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/modal.js"></script>
+    <script src="js/main.js"></script>
+    <script>hljs.highlightAll();</script>
+</body>
+
+</html>
